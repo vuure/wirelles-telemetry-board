@@ -67469,7 +67469,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4edb0676-c59e-4c32-99a6-7169ea0cad96")
-		(property "Reference" "ESP32-S3-WROOM-1U-N16"
+		(property "Reference" "U1"
 			(at 229.87 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67479,7 +67479,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "ESP32-S3-WROOM-1U-N16"
 			(at 229.87 16.764 0)
 			(hide yes)
 			(show_name no)
@@ -67490,7 +67490,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP4x4mm"
+		(property "Footprint" "wirellesboardelements:ESP32-S3-WROOM-1-N16"
 			(at 229.87 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -67660,7 +67660,7 @@
 		(instances
 			(project "WirellesTelemetryBoard"
 				(path "/c8f15962-2d60-45e7-87af-9b148c01d905"
-					(reference "ESP32-S3-WROOM-1U-N16")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -68306,9 +68306,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6b710473-63a5-4bce-a0f0-74cc49f12cbb")
-		(property "Reference" "SN65HVD231"
+		(property "Reference" "U4"
 			(at 66.04 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68318,8 +68317,8 @@
 				)
 			)
 		)
-		(property "Value" ""
-			(at 66.04 115.57 0)
+		(property "Value" "SN65HVD231"
+			(at 65.786 123.698 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -68399,7 +68398,7 @@
 		(instances
 			(project "WirellesTelemetryBoard"
 				(path "/c8f15962-2d60-45e7-87af-9b148c01d905"
-					(reference "SN65HVD231")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -68416,7 +68415,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6d01a931-2c16-42aa-b407-4b0cfbc21442")
-		(property "Reference" "Ra-02"
+		(property "Reference" "U2"
 			(at 63.5 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68426,8 +68425,8 @@
 				)
 			)
 		)
-		(property "Value" ""
-			(at 63.5 77.47 0)
+		(property "Value" "Ra-02"
+			(at 63.246 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -68531,7 +68530,7 @@
 		(instances
 			(project "WirellesTelemetryBoard"
 				(path "/c8f15962-2d60-45e7-87af-9b148c01d905"
-					(reference "Ra-02")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -69448,7 +69447,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a17776cf-8006-4439-ad8c-0d57b080bec2")
-		(property "Reference" "TPS54302"
+		(property "Reference" "U3"
 			(at 60.96 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -69458,7 +69457,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "TPS54302"
 			(at 60.96 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -69533,7 +69532,7 @@
 		(instances
 			(project "WirellesTelemetryBoard"
 				(path "/c8f15962-2d60-45e7-87af-9b148c01d905"
-					(reference "TPS54302")
+					(reference "U3")
 					(unit 1)
 				)
 			)
