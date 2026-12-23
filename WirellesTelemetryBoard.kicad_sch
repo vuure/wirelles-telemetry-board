@@ -1378,8 +1378,8 @@
 					)
 				)
 			)
-			(property "Footprint" ""
-				(at 0 -43.18 0)
+			(property "Footprint" "wirellesboardelements:ESP32-S3-WROOM-1-N16"
+				(at 0 39.116 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1390,7 +1390,7 @@
 				)
 			)
 			(property "Datasheet" "kicad-embed://esp32-s3-wroom-1_wroom-1u_datasheet_en (1).pdf"
-				(at 0 39.624 0)
+				(at 0 41.402 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1401,7 +1401,7 @@
 				)
 			)
 			(property "Description" "ESP32 S3 WROOM 1U"
-				(at 0 42.164 0)
+				(at 0 43.942 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1412,7 +1412,7 @@
 				)
 			)
 			(property "Manufacturer" "Espressif"
-				(at 0 44.958 0)
+				(at 0 46.736 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -68318,7 +68318,7 @@
 			)
 		)
 		(property "Value" "SN65HVD231"
-			(at 65.786 123.698 0)
+			(at 99.822 139.954 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -68426,7 +68426,7 @@
 			)
 		)
 		(property "Value" "Ra-02"
-			(at 63.246 88.9 0)
+			(at 102.87 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -69445,7 +69445,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a17776cf-8006-4439-ad8c-0d57b080bec2")
 		(property "Reference" "U3"
 			(at 60.96 21.59 0)
@@ -69458,7 +69457,7 @@
 			)
 		)
 		(property "Value" "TPS54302"
-			(at 60.96 30.48 0)
+			(at 150.876 61.214 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -70106,7 +70105,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "becfdcfd-f643-4997-bb52-ac807ca4a952")
 		(property "Reference" "J1"
 			(at 121.92 99.0599 90)
@@ -70120,8 +70118,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 133.35 99.06 0)
+		(property "Value" "USB4110-GF-A"
+			(at 148.336 140.462 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

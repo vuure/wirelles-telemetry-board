@@ -611,14 +611,44 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Tolerance",
+          "name": "Tolerance",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Açıklama",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer",
+          "name": "Manufacturer",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
-      "sort_field": "Referans"
+      "sort_field": "${EXCLUDE_FROM_BOARD}"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -661,7 +691,7 @@
         "uuid": "c8f15962-2d60-45e7-87af-9b148c01d905"
       }
     ],
-    "used_designators": "U1-4,D1,L1,#PWR1-26,#FLG1-3,R1-12,C1-12,SW1-2,J1",
+    "used_designators": "U1-5,D1,L1,#PWR1-26,#FLG1-3,R1-12,C1-12,SW1-2,J1",
     "variants": []
   },
   "sheets": [
