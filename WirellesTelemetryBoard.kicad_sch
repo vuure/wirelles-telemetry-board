@@ -22973,7 +22973,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "wirellesboardelements:ESP32-S3-WROOM-1U"
+		(symbol "wirellesboardelements:ESP32-S3-WROOM-1-N16"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -23000,7 +23000,7 @@
 					)
 				)
 			)
-			(property "Footprint" "wirellesboardelements:ESP32-S3-WROOM-1-N16"
+			(property "Footprint" "RF_Module:ESP32-S3-WROOM-1"
 				(at 0 39.116 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -23022,7 +23022,7 @@
 					)
 				)
 			)
-			(property "Description" "ESP32 S3 WROOM 1U"
+			(property "Description" "ESP32 S3 WROOM 1 N16"
 				(at 0 43.942 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -23055,7 +23055,7 @@
 					)
 				)
 			)
-			(symbol "ESP32-S3-WROOM-1U_1_1"
+			(symbol "ESP32-S3-WROOM-1-N16_1_1"
 				(rectangle
 					(start -12.7 36.83)
 					(end 12.7 -36.83)
@@ -89665,7 +89665,7 @@
 		)
 	)
 	(symbol
-		(lib_id "wirellesboardelements:ESP32-S3-WROOM-1U")
+		(lib_id "wirellesboardelements:ESP32-S3-WROOM-1-N16")
 		(at 229.87 59.69 0)
 		(unit 1)
 		(body_style 1)
@@ -89697,8 +89697,8 @@
 				)
 			)
 		)
-		(property "Footprint" "wirellesboardelements:ESP32-S3-WROOM-1-N16"
-			(at 229.87 102.87 0)
+		(property "Footprint" "RF_Module:ESP32-S3-WROOM-1"
+			(at 229.87 20.574 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -89709,7 +89709,7 @@
 			)
 		)
 		(property "Datasheet" "kicad-embed://esp32-s3-wroom-1_wroom-1u_datasheet_en (1).pdf"
-			(at 229.87 20.066 0)
+			(at 229.87 18.288 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -89719,8 +89719,8 @@
 				)
 			)
 		)
-		(property "Description" "ESP32 S3 WROOM 1U"
-			(at 229.87 17.526 0)
+		(property "Description" "ESP32 S3 WROOM 1 N16"
+			(at 229.87 15.748 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -89731,7 +89731,7 @@
 			)
 		)
 		(property "Manufacturer" "Espressif"
-			(at 229.87 14.732 0)
+			(at 229.87 12.954 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
