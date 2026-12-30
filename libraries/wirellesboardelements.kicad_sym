@@ -21259,7 +21259,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "ESP32-S3-WROOM-1U"
+	(symbol "ESP32-S3-WROOM-1-N16"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -21286,7 +21286,7 @@
 				)
 			)
 		)
-		(property "Footprint" "wirellesboardelements:ESP32-S3-WROOM-1-N16"
+		(property "Footprint" "RF_Module:ESP32-S3-WROOM-1"
 			(at 0 39.116 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21308,7 +21308,7 @@
 				)
 			)
 		)
-		(property "Description" "ESP32 S3 WROOM 1U"
+		(property "Description" "ESP32 S3 WROOM 1 N16"
 			(at 0 43.942 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21341,7 +21341,7 @@
 				)
 			)
 		)
-		(symbol "ESP32-S3-WROOM-1U_1_1"
+		(symbol "ESP32-S3-WROOM-1-N16_1_1"
 			(rectangle
 				(start -12.7 36.83)
 				(end 12.7 -36.83)
