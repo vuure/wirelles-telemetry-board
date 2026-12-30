@@ -7,7 +7,7 @@
 		(at 0 -0.5 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "9bc05617-0dfb-43c7-8d2f-e8649c403649")
+		(uuid "44024b2e-6ff7-458d-abfb-286dbc8cf517")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "106a044c-51e6-4e76-b594-df2ba29d24d8")
+		(uuid "f54ac77d-562f-42f9-b771-45582e32f29c")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a09afd40-d913-4dd2-8137-7f916ac0f3b6")
+		(uuid "b2b66f72-a58c-4a40-bd39-69f01b661204")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "57b4f30a-2162-49f5-8fcd-0f5fa85bb150")
+		(uuid "97ef4a4b-fd4d-4c51-aa10-db49c8a2c009")
 		(effects
 			(font
 				(size 1 1)
@@ -53,18 +53,18 @@
 			)
 		)
 	)
-	(attr smd)
+	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_rect
-		(start -12.4 -5.5)
-		(end 12.5 5.5)
+		(start -11.5 -4.6)
+		(end 11.5 4.6)
 		(stroke
 			(width 0.1)
 			(type solid)
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "ecc05741-f016-4d09-83d9-164b99de94e6")
+		(uuid "f5f39404-1cd8-42d9-ba4c-2f4dd770d5fb")
 	)
 	(fp_rect
 		(start -11.65 -4.75)
@@ -75,7 +75,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "6d2613c8-bc4e-4067-a1e6-fb448fcd21cc")
+		(uuid "5251a141-f14e-47dc-ab49-1be1d76c375d")
 	)
 	(fp_rect
 		(start -11.4 -4.5)
@@ -86,13 +86,13 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "88e0041e-359a-4fd6-8bd5-65d96b7d9511")
+		(uuid "802db3c3-c705-40f6-ad95-1ab5a726e00c")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 2.5 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "72fb7b55-9fcf-4715-9b90-eb0c176cf566")
+		(uuid "0709c7ff-5e0c-4135-847e-8b7a347340ee")
 		(effects
 			(font
 				(size 1 1)
@@ -102,21 +102,21 @@
 	)
 	(pad "1" thru_hole roundrect
 		(at -7.5 0)
-		(size 1.27 1.27)
-		(drill 0.8)
+		(size 2 2)
+		(drill 1.4)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(roundrect_rratio 0.5)
-		(uuid "13ac27db-3336-4d59-ad8c-512dfe390dc5")
+		(roundrect_rratio 0.095)
+		(uuid "72f84ee8-f915-4c48-a662-cbc184a5ce04")
 	)
 	(pad "2" thru_hole roundrect
 		(at 7.5 0)
-		(size 1.27 1.27)
-		(drill 0.8)
+		(size 2 2)
+		(drill 1.4)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(roundrect_rratio 0.5)
-		(uuid "66ab8288-90d9-424c-b3ea-1f945bad2052")
+		(roundrect_rratio 0.1496062992)
+		(uuid "370cb33f-c689-45f5-b512-16400d2dc8a3")
 	)
 	(embedded_fonts no)
 )
