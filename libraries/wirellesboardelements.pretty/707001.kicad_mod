@@ -7,7 +7,7 @@
 		(at 0 -0.5 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "601831a9-0f8f-43c9-a865-eafaa11740f4")
+		(uuid "9e9f8827-7b13-4e71-8bad-ffb6b155bdda")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "710fd5a0-be18-4580-b8a6-80823ed29975")
+		(uuid "5d0372f3-657e-466b-8155-6179ed1c14a4")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b650c4e8-6a7a-4c33-893c-46519a2a453e")
+		(uuid "9f689023-6262-4abe-ae9f-be13eacce8cc")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "af8985a4-b6c5-4cb7-8f91-674748cfb685")
+		(uuid "5bcd546d-02ea-4660-b640-0b7927ebf07a")
 		(effects
 			(font
 				(size 1 1)
@@ -55,11 +55,44 @@
 	)
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -12.4 -5.5)
+		(end 12.5 5.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "bd48fe2f-df99-46e0-a5b9-bfce39cb78ee")
+	)
+	(fp_rect
+		(start -11.65 -4.75)
+		(end 11.65 4.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "dda4992f-6d21-4551-9853-cc44b892b1d6")
+	)
+	(fp_rect
+		(start -11.4 -4.5)
+		(end 11.4 4.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a3903378-a3eb-4f1a-9951-98514b873322")
+	)
 	(fp_text user "${REFERENCE}"
 		(at 0 2.5 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "55d59464-3d7c-4e4f-9111-180d83725b6c")
+		(uuid "ca68ddd8-088f-4995-bdbb-7c70e3adaddd")
 		(effects
 			(font
 				(size 1 1)
@@ -68,22 +101,22 @@
 		)
 	)
 	(pad "1" thru_hole roundrect
-		(at -3.5 0)
+		(at -7.5 0)
 		(size 1.27 1.27)
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.15)
-		(uuid "d4b8b6ba-14a2-47ec-b842-450c6347a9e5")
+		(uuid "141e1a6a-88b7-42a2-bfa7-701cbe78fa6a")
 	)
 	(pad "2" thru_hole roundrect
-		(at 3.5 0)
+		(at 7.5 0)
 		(size 1.27 1.27)
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.15)
-		(uuid "afa018ae-903a-43f2-b16f-5e03cb107a17")
+		(uuid "7c24b93e-2b25-4ee7-b541-9db14dcd201d")
 	)
 	(embedded_fonts no)
 )
