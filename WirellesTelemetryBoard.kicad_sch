@@ -85652,12 +85652,6 @@
 		(uuid "33e2ae41-bba7-4642-a0a5-8a8022648efe")
 	)
 	(junction
-		(at 85.09 110.49)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3cff3db3-6a81-4997-b9e7-0e24da4a7373")
-	)
-	(junction
 		(at 30.48 21.59)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -85674,12 +85668,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4d544566-5a66-4629-ae03-abf610d78525")
-	)
-	(junction
-		(at 85.09 119.38)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4db3e429-cb2f-43df-8620-f04fedbf85e8")
 	)
 	(junction
 		(at 88.9 43.18)
@@ -86125,7 +86113,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 110.49) (xy 90.17 110.49)
+			(xy 78.74 113.03) (xy 90.17 113.03)
 		)
 		(stroke
 			(width 0)
@@ -86625,16 +86613,6 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 118.11) (xy 85.09 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "51273de6-6b50-4d3e-86ed-41f35b1bc3ef")
-	)
-	(wire
-		(pts
 			(xy 48.26 85.09) (xy 48.26 81.28)
 		)
 		(stroke
@@ -87015,16 +86993,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 110.49) (xy 85.09 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "819d8bde-b90c-4660-86ae-7f2f3dfb581c")
-	)
-	(wire
-		(pts
 			(xy 146.05 99.06) (xy 148.59 99.06)
 		)
 		(stroke
@@ -87045,7 +87013,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 119.38) (xy 85.09 119.38)
+			(xy 78.74 116.84) (xy 90.17 116.84)
 		)
 		(stroke
 			(width 0)
@@ -87495,16 +87463,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 110.49) (xy 78.74 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cd62c89c-ed49-4495-ab0a-2f85ce01f165")
-	)
-	(wire
-		(pts
 			(xy 120.65 87.63) (xy 124.46 87.63)
 		)
 		(stroke
@@ -87685,16 +87643,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 119.38) (xy 78.74 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dffa2e91-9fbe-4588-87f4-ad6eca967216")
-	)
-	(wire
-		(pts
 			(xy 245.11 45.72) (xy 254 45.72)
 		)
 		(stroke
@@ -87862,16 +87810,6 @@
 			(type default)
 		)
 		(uuid "f5032c81-d472-44ea-b9bb-92b3ca26a000")
-	)
-	(wire
-		(pts
-			(xy 85.09 119.38) (xy 90.17 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8c1a97c-838c-4d67-88a5-5d94e8e260b5")
 	)
 	(wire
 		(pts
@@ -88155,7 +88093,7 @@
 	)
 	(global_label "CAN_H"
 		(shape input)
-		(at 90.17 119.38 0)
+		(at 90.17 116.84 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -88165,7 +88103,7 @@
 		)
 		(uuid "4316c4ea-d2ea-4b36-8797-9358f9a01ec9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 99.1424 119.38 0)
+			(at 99.1424 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88491,7 +88429,7 @@
 	)
 	(global_label "CAN_L"
 		(shape input)
-		(at 90.17 110.49 0)
+		(at 90.17 113.03 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -88501,7 +88439,7 @@
 		)
 		(uuid "b06fc7b1-6418-45ce-a34d-03e88acf584d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 98.84 110.49 0)
+			(at 98.84 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -89014,7 +88952,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "wirellesboardelements:707001"
 			(at 19.05 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -89068,110 +89006,6 @@
 			(project "WirellesTelemetryBoard"
 				(path "/c8f15962-2d60-45e7-87af-9b148c01d905"
 					(reference "U5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D")
-		(at 85.09 114.3 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "106c65b0-68bb-461f-8b86-29a19b79cfdc")
-		(property "Reference" "D3"
-			(at 87.63 113.0299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SMBJ16A-TKS"
-			(at 87.63 115.5699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMB"
-			(at 85.09 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 85.09 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 85.09 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 85.09 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 85.09 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cfc6c013-a02f-4646-873d-3989aa76cd11")
-		)
-		(pin "2"
-			(uuid "e5953968-2dbf-4bf7-a4d4-4d9f40d9255a")
-		)
-		(instances
-			(project "WirellesTelemetryBoard"
-				(path "/c8f15962-2d60-45e7-87af-9b148c01d905"
-					(reference "D3")
 					(unit 1)
 				)
 			)
